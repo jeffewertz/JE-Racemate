@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>JE Racemate</title>
+<meta name="description" content="Spotter mit Stimme und HUD für Le Mans Ultimate. Kostenlos für Windows, auf Deutsch, Englisch und Französisch.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="bilder/symbol.png">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<nav>
+  <a class="logo" href="#start"><img src="bilder/logo.webp" alt="JE Racemate" width="1000" height="257"></a>
+  <div class="wege">
+    <a href="#stimme" data-t="n_stimme">Stimme</a>
+    <a href="#hud">HUD</a>
+    <a href="#box" data-t="n_box">Boxenmenü</a>
+    <a href="#hilf" data-t="n_hilf" hidden>Unterstützen</a>
+    <a href="#download">Download</a>
+  </div>
+  <div class="sprachen" role="group" aria-label="Sprache / Language / Langue">
+    <button id="s-de" lang="de" aria-label="Deutsch">DE</button>
+    <button id="s-en" lang="en" aria-label="English">EN</button>
+    <button id="s-fr" lang="fr" aria-label="Français">FR</button>
+  </div>
+</nav>
+
+<header id="start">
+  <picture class="poster">
+    <source media="(max-width:760px)" srcset="bilder/start_hoch.webp">
+    <img src="bilder/start.webp" alt="" width="1920" height="1080">
+  </picture>
+  <div class="oben">
+    <h1 data-t="titel">Dein Spotter für Le Mans Ultimate</h1>
+    <p data-t="unter">Er sagt dir, wer neben dir fährt, rechnet deine Energie aus und antwortet, wenn du ihn etwas fragst. Dazu ein HUD, das du dir selbst zusammenstellst.</p>
+    <p class="los"><a class="knopf" href="https://github.com/jeffewertz/JE-Racemate/releases" data-t="laden">Kostenlos herunterladen</a><span data-t="klein">Beta für Windows</span></p>
+  </div>
+  <div class="live">
+    <img data-b="standings" src="bilder/de_standings.webp" alt="Standings" width="974" height="312">
+    <img data-b="rennen" src="bilder/de_rennen.webp" alt="Position" width="660" height="350">
+    <img data-b="dash" src="bilder/de_dash.webp" alt="Dashboard" width="800" height="284">
+  </div>
+</header>
+
+<section id="stimme" class="rot">
+  <div class="kopf">
+    <h2 data-t="st_t">Hör ihn dir an</h2>
+    <p data-t="st_p">Das ist die echte Stimme aus dem Programm. Tipp auf einen Satz.</p>
+  </div>
+  <div class="zwei">
+    <div>
+      <h3 data-t="st_a">Das sagt er von selbst</h3>
+      <div class="rufe">
+        <button id="t-links" data-ton="links">Auto links.</button>
+        <button id="t-frei" data-ton="frei">Frei.</button>
+        <button id="t-gelb" data-ton="gelb">Gelbe Flagge in Sektor 2.</button>
+        <button id="t-hyper" data-ton="hyper">Hypercar von hinten, 2,9 Sekunden.</button>
+        <button id="t-box" data-ton="box">Box diese Runde.</button>
+      </div>
+      <p data-t="st_a2">Dazu kommen Abstände, Rundenzeiten, Reifen, Wetter, Schaden, Strafen und Track Limits. Jede Ansage kannst du einzeln abschalten.</p>
+    </div>
+    <div>
+      <h3 data-t="st_b">Das kannst du ihn fragen</h3>
+      <div class="fragen">
+        <button id="t-tanken" data-ton="tanken"><b data-q="tanken">Wie viel muss ich nachtanken?</b><span data-s="tanken">Du musst 8 Prozent Energie nachtanken. Beim Sprit fehlen 1,4 Liter mit Zusatzrunde.</span></button>
+        <button id="t-vorne" data-ton="vorne"><b data-q="vorne">Wer ist vor mir?</b><span data-s="vorne">Vor dir Weber, 0,3 Sekunden.</span></button>
+        <button id="t-wetter" data-ton="wetter"><b data-q="wetter">Wie wird das Wetter?</b><span data-s="wetter">Trocken. Strecke 27 Grad, Hoher Grip. In 1 Runde Regen zu 35 Prozent.</span></button>
+      </div>
+      <p data-t="st_b2">Funktaste am Lenkrad halten und sprechen. Die Erkennung läuft auf deinem PC, deine Stimme geht nicht ins Internet.</p>
+    </div>
+  </div>
+</section>
+
+<section id="hud">
+  <div class="kopf">
+    <h2 data-t="hud_t">Zehn Fenster, so wie du sie willst</h2>
+    <p data-t="hud_p">Jedes Fenster hat seine eigene Größe, Transparenz und seinen eigenen Platz. Fast jeden Wert kannst du einzeln ein- und ausschalten. In den Menüs von LMU verschwindet das HUD.</p>
+  </div>
+  <div class="fenster">
+    <figure><img data-b="standings" src="bilder/de_standings.webp" alt="" width="974" height="312" loading="lazy"><figcaption><b>Standings</b> <span data-t="h1">Bis zu 27 Spalten, vom Abstand bis zur Energie der anderen.</span></figcaption></figure>
+    <figure><img data-b="relativ" src="bilder/de_relativ.webp" alt="" width="800" height="512" loading="lazy"><figcaption><b>Relative</b> <span data-t="h3">Wer auf der Strecke direkt um dich herum fährt.</span></figcaption></figure>
+    <figure><img data-b="energie" src="bilder/de_energie.webp" alt="" width="660" height="606" loading="lazy"><figcaption><b data-t="h2t">Energie und Kraftstoff</b> <span data-t="h2">Verbrauch gegen dein Ziel, Reichweite in Runden und Zeit.</span></figcaption></figure>
+    <figure><img data-b="reifen" src="bilder/de_reifen.webp" alt="" width="800" height="448" loading="lazy"><figcaption><b data-t="h4t">Reifen und Schaden</b> <span data-t="h4">Profil, Druck, Temperaturen und Bremsen. Schaden erscheint nur, wenn es einen gibt.</span></figcaption></figure>
+    <figure><img data-b="wetter" src="bilder/de_wetter.webp" alt="" width="800" height="350" loading="lazy"><figcaption><b data-t="h5t">Wetter und Strecke</b> <span data-t="h5">Vorhersage nach Runden, Grip und Nässe.</span></figcaption></figure>
+    <figure><img data-b="rennen" src="bilder/de_rennen.webp" alt="" width="660" height="350" loading="lazy"><figcaption><b data-t="h6t">Position und Rundenzeit</b> <span data-t="h6">Auch die voraussichtliche und deine optimale Runde.</span></figcaption></figure>
+    <figure class="paar"><img data-b="tacho" src="bilder/de_tacho.webp" alt="" width="688" height="488" loading="lazy"><img data-b="dash" src="bilder/de_dash.webp" alt="" width="800" height="284" loading="lazy"><figcaption><b data-t="h7t">Tacho oder Dashboard</b> <span data-t="h7">Mit Delta, TC, ABS und Bremsbalance.</span></figcaption></figure>
+    <figure class="klein"><img data-b="karte" src="bilder/de_karte.webp" alt="" width="460" height="508" loading="lazy"><figcaption><b data-t="h8t">Streckenkarte</b> <span data-t="h8">Das P zeigt, wo du nach dem Boxenstopp herauskommst.</span></figcaption></figure>
+    <figure class="klein"><img data-b="radar" src="bilder/de_radar.webp" alt="" width="364" height="364" loading="lazy"><figcaption><b>Radar</b> <span data-t="h9">Autos neben dir, auf einen Blick.</span></figcaption></figure>
+  </div>
+  <p class="notiz" data-t="hud_n">Das zehnte Fenster zeigt den Funk als Text. Die Werte auf den Bildern stammen aus dem eingebauten Demo-Rennen.</p>
+</section>
+
+<section id="box" class="tief">
+  <div class="kopf">
+    <h2 data-t="bx_t">Stell das Boxenmenü mit deiner Stimme ein</h2>
+    <p data-t="bx_p">Funktaste halten und sagen, was du beim Stopp brauchst. Der Spotter trägt es in LMU ein und liest dir vor, was dort steht. Diese Funktion ist neu in der Beta.</p>
+  </div>
+  <div class="blasen">
+    <p><span data-t="bx1">Auf 45 Prozent VE tanken</span></p>
+    <p><span data-t="bx2">Reifen vorne links wechseln</span></p>
+    <p><span data-t="bx3">Fuel Ratio auf 0,85</span></p>
+    <p><span data-t="bx4">Alles reparieren</span></p>
+  </div>
+  <div class="drei">
+    <div><h3>Race Control</h3><p data-t="m1">Alle Vorfälle des Rennens in einer Liste. Ein Klick springt im Replay an die richtige Stelle.</p></div>
+    <div><h3 data-t="m2t">Tankrechner</h3><p data-t="m2">Stints und Stopps planen, mit deinem echten Verbrauch oder mit Werten von Hand.</p></div>
+    <div><h3 data-t="m3t">Drei Sprachen</h3><p data-t="m3">Programm, HUD und Stimme auf Deutsch, Englisch und Französisch. Einheiten wählst du selbst.</p></div>
+  </div>
+</section>
+
+<section id="hilf" hidden>
+  <div class="kaffee">
+    <div>
+      <h2 data-t="u_t">Gefällt dir JE Racemate?</h2>
+      <p data-t="u_p">Das Programm ist kostenlos, ohne Konto und ohne Anmeldung. Wenn du die Arbeit daran unterstützen möchtest, freue ich mich über eine kleine Spende. Sie ist freiwillig und schaltet nichts frei.</p>
+    </div>
+    <!-- Link zur Spendenseite: hier in href eintragen, dann data-fehlt löschen -->
+    <a id="spende" class="knopf" href="#hilf" data-fehlt data-t="u_k">Projekt unterstützen</a>
+  </div>
+</section>
+
+<section id="download" class="rot">
+  <div class="kopf"><h2 data-t="d_t">In drei Schritten auf der Strecke</h2></div>
+  <ol>
+    <li><h3 data-t="d1t">Installieren</h3><p data-t="d1">Setup herunterladen und öffnen. Es ist rund 30 MB groß. Beim ersten Start lädt das Programm einmalig 236 MB für Stimme und Spracherkennung.</p></li>
+    <li><h3 data-t="d2t">LMU verbinden</h3><p data-t="d2">In LMU unter Settings, Gameplay „Enable Plugins“ einschalten und das Spiel neu starten. Für das HUD LMU auf Randlos oder Fenster stellen.</p></li>
+    <li><h3 data-t="d3t">Losfahren</h3><p data-t="d3">Auf die Strecke fahren, der Spotter verbindet sich von selbst. Ohne Spiel kannst du alles im Demo-Rennen ausprobieren.</p></li>
+  </ol>
+  <p class="los"><a class="knopf hell" href="https://github.com/jeffewertz/JE-Racemate/releases" data-t="laden">Kostenlos herunterladen</a><span data-t="klein">Beta für Windows</span></p>
+  <p class="notiz" data-t="d_n">Windows kann beim Öffnen warnen, weil das Setup noch keine Signatur hat. Dann auf „Weitere Informationen“ und „Trotzdem ausführen“ klicken. Das Programm ist im Test: Verlass dich beim Tanken und bei „Auto links“ nicht blind darauf.</p>
+</section>
+
+<footer>
+  <img src="bilder/logo.webp" alt="JE Racemate" width="1000" height="257">
+  <div>
+    <p data-t="f1">JE Racemate ist ein unabhängiges Programm. Es gehört nicht zu Studio 397, Motorsport Games, der FIA WEC oder den 24 Stunden von Le Mans. Alle Marken gehören ihren Inhabern.</p>
+    <p><span data-t="f2">Bild oben: bearbeitet nach „Virage du Raidillon Spa Francorchamps“ von JCD44,</span> <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. <span data-t="f3">Stimme: Supertonic 3.</span></p>
+    <p><span data-t="f4">Datenschutz: Diese Seite nutzt keine Cookies und keine Statistik, deine Sprachwahl bleibt in deinem Browser. Sie liegt bei GitHub, das aus Sicherheitsgründen die IP-Adresse der Besucher speichert.</span> <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" data-t="f5">Datenschutz bei GitHub</a></p>
+    <p><span data-t="f6">Verantwortlich:</span> <a href="https://github.com/jeffewertz">jeffewertz</a>. <span data-t="f7">Fragen und Fehler:</span> <a href="https://github.com/jeffewertz/JE-Racemate/issues" data-t="f8">auf GitHub melden</a></p>
+  </div>
+</footer>
+<script src="texte.js"></script>
+<script src="seite.js"></script>
+</body>
+</html>
