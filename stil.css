@@ -95,12 +95,13 @@ footer p{max-width:80ch}
   .wege{display:none}
   .sprachen{margin-left:auto}
   header{grid-template-columns:minmax(0,1fr) minmax(0,280px)}
+  .poster img{transform:translateY(6vw);-webkit-mask-image:linear-gradient(transparent,#000 14vw);mask-image:linear-gradient(transparent,#000 14vw)}
   figure:nth-child(n){grid-column:span 6}
   figure:nth-child(1){grid-column:1/-1}
 }
 @media(max-width:760px){
   header{grid-template-columns:minmax(0,1fr);gap:0}
-  .poster img{top:auto;bottom:20vw;height:auto;aspect-ratio:1}
+  .poster img{transform:none;-webkit-mask-image:none;mask-image:none;top:auto;bottom:20vw;height:auto;aspect-ratio:1}
   .poster::after{background:linear-gradient(0deg,#0d0508 20vw,#0d050800 40vw,#0d050800 82vw,#0d0508 118vw)}
   .live{margin-top:52vw}
   .live img:first-child{width:100%}
