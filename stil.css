@@ -73,6 +73,13 @@ figcaption b{display:block;color:#fff;font-size:19px}
 .paar img:first-child{display:none}
 .klein img{width:auto;height:170px}
 
+.schau{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:center}
+.schau+.schau{margin-top:clamp(56px,7vw,104px)}
+.schau p{margin-top:18px}
+.schau img{width:100%;border-radius:10px}
+.schau .schmal{display:none}
+.kommt{display:inline-block;background:var(--rot);font-weight:600;padding:5px 12px;border-radius:6px}
+
 .blasen{display:flex;flex-wrap:wrap;gap:20px 26px;margin-bottom:clamp(48px,6vw,80px)}
 .blasen p{position:relative;transform:skewX(-10deg);background:var(--rot);border-radius:14px;padding:16px 26px;font:italic 800 clamp(24px,2.7vw,34px)/1.1 "Barlow Condensed",sans-serif;margin-bottom:18px}
 .blasen p::after{content:"";position:absolute;left:28px;top:calc(100% - 1px);border:solid transparent;border-width:20px 26px 0 6px;border-top-color:var(--rot)}
@@ -114,6 +121,11 @@ footer p{max-width:80ch}
   .klein img{flex:none;height:150px}
   .klein figcaption{margin:0}
   footer img{width:180px}
+}
+@media(max-width:760px){
+  .schau{grid-template-columns:minmax(0,1fr)}
+  .schau .gross{display:none}
+  .schau .schmal{display:block}
 }
 @media(max-width:350px){nav{gap:12px}.logo img{width:140px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

@@ -6,7 +6,7 @@
 <meta name="description" content="Spotter mit Stimme und HUD für Le Mans Ultimate. Kostenlos für Windows, auf Deutsch, Englisch und Französisch.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="bilder/symbol.png">
-<link rel="stylesheet" href="stil.css">
+<link rel="stylesheet" href="stil.css?v=3">
 </head>
 <body>
 <nav>
@@ -14,6 +14,7 @@
   <div class="wege">
     <a href="#stimme" data-t="n_stimme">Stimme</a>
     <a href="#hud">HUD</a>
+    <a href="#rennen">Race Control</a>
     <a href="#box" data-t="n_box">Boxenmenü</a>
     <a href="#hilf" data-t="n_hilf">Unterstützen</a>
     <a href="#download">Download</a>
@@ -90,7 +91,28 @@
   <p class="notiz" data-t="hud_n">Das zehnte Fenster zeigt den Funk als Text. Die Werte auf den Bildern stammen aus dem eingebauten Demo-Rennen.</p>
 </section>
 
-<section id="box" class="tief">
+<section id="rennen" class="tief">
+  <div class="schau">
+    <div>
+      <h2>Race Control</h2>
+      <p data-t="rc1">Unfälle, Track Limits, Strafen, Flaggen und Boxenstopps stehen während des Rennens in einer Liste, für alle Autos oder nur für dich.</p>
+      <p data-t="rc2">Klick auf einen Vorfall, dann springt das LMU-Replay kurz davor. Das geht, sobald du nicht mehr im Auto sitzt.</p>
+    </div>
+    <a data-h="leitung" href="bilder/de_leitung.webp"><img class="gross" data-b="leitung" src="bilder/de_leitung.webp" alt="Race Control" width="2140" height="1244" loading="lazy"><img class="schmal" data-b="leitung_klein" src="bilder/de_leitung_klein.webp" alt="Race Control" width="1272" height="1066" loading="lazy"></a>
+  </div>
+  <div class="schau">
+    <div>
+      <h2 data-t="rb_t">Rennbericht</h2>
+      <p class="kommt" data-t="rb_neu">Kommt mit Version 0.0.7</p>
+      <p data-t="rb1">Nach dem Ziel siehst du Rundenzeiten, Positionen, Verbrauch und Stopps auf einer Seite.</p>
+      <p data-t="rb2">Mit einem Klick wird daraus ein Bild, zum Beispiel für Discord. Die Daten bleiben auf deinem Computer.</p>
+    </div>
+    <a data-h="bericht" href="bilder/de_bericht.webp"><img data-b="bericht" src="bilder/de_bericht.webp" alt="" width="1600" height="1000" loading="lazy"></a>
+  </div>
+  <p class="notiz" data-t="rb_n">Namen und Werte auf den Bildern sind Beispiele. Tipp auf ein Bild, um es groß zu sehen.</p>
+</section>
+
+<section id="box">
   <div class="kopf">
     <h2 data-t="bx_t">Stell das Boxenmenü mit deiner Stimme ein</h2>
     <p data-t="bx_p">Funktaste halten und sagen, was du beim Stopp brauchst. Der Spotter trägt es in LMU ein und liest dir vor, was dort steht. Diese Funktion ist neu in der Beta.</p>
@@ -101,8 +123,7 @@
     <p><span data-t="bx3">Fuel Ratio auf 0,85</span></p>
     <p><span data-t="bx4">Alles reparieren</span></p>
   </div>
-  <div class="drei">
-    <div><h3>Race Control</h3><p data-t="m1">Alle Vorfälle des Rennens in einer Liste. Ein Klick springt im Replay an die richtige Stelle.</p></div>
+  <div class="zwei">
     <div><h3 data-t="m2t">Tankrechner</h3><p data-t="m2">Stints und Stopps planen, mit deinem echten Verbrauch oder mit Werten von Hand.</p></div>
     <div><h3 data-t="m3t">Drei Sprachen</h3><p data-t="m3">Programm, HUD und Stimme auf Deutsch, Englisch und Französisch. Einheiten wählst du selbst.</p></div>
   </div>
@@ -138,7 +159,7 @@
     <p><span data-t="f6">Verantwortlich:</span> <a href="https://github.com/jeffewertz">jeffewertz</a>. <span data-t="f7">Fragen und Fehler:</span> <a href="https://github.com/jeffewertz/JE-Racemate/issues" data-t="f8">auf GitHub melden</a></p>
   </div>
 </footer>
-<script src="texte.js"></script>
-<script src="seite.js"></script>
+<script src="texte.js?v=3"></script>
+<script src="seite.js?v=3"></script>
 </body>
 </html>

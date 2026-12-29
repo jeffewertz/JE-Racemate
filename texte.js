@@ -1,6 +1,13 @@
 // Englisch und Französisch. Der deutsche Text steht direkt in index.html.
 const TEXTE = {
  "en": {
+  "rc1": "Accidents, track limits, penalties, flags and pit stops are listed during the race, for every car or just for you.",
+  "rc2": "Click an incident and the LMU replay jumps to just before it. This works as soon as you are out of the car.",
+  "rb_t": "Race report",
+  "rb_neu": "Coming with version 0.0.7",
+  "rb1": "After the finish you see lap times, positions, consumption and stops on one page.",
+  "rb2": "One click turns it into a picture, for Discord for example. The data stays on your computer.",
+  "rb_n": "Names and values in the pictures are examples. Tap a picture to see it full size.",
   "n_hilf": "Support",
   "u_t": "Do you like JE Racemate?",
   "u_p": "The app is free, with no account and no sign-up. If you would like to support the work on it, I’d be happy about a small donation. It is voluntary and doesn’t unlock anything.",
@@ -41,7 +48,6 @@ const TEXTE = {
   "bx2": "Change the front left tyre",
   "bx3": "Fuel ratio to 0.85",
   "bx4": "Repair everything",
-  "m1": "Every incident of the race in one list. One click jumps to the right moment in the replay.",
   "m2t": "Fuel calculator",
   "m2": "Plan stints and stops with your real usage or with values you enter by hand.",
   "m3t": "Three languages",
@@ -64,6 +70,13 @@ const TEXTE = {
   "f8": "report on GitHub"
  },
  "fr": {
+  "rc1": "Accidents, limites de piste, pénalités, drapeaux et arrêts aux stands s’affichent dans une liste pendant la course, pour toutes les voitures ou seulement pour toi.",
+  "rc2": "Clique sur un incident et le replay de LMU saute juste avant. Ça marche dès que tu n’es plus dans la voiture.",
+  "rb_t": "Bilan de course",
+  "rb_neu": "Arrive avec la version 0.0.7",
+  "rb1": "Après l’arrivée, tu vois tes temps au tour, tes positions, ta consommation et tes arrêts sur une seule page.",
+  "rb2": "Un clic en fait une image, par exemple pour Discord. Les données restent sur ton ordinateur.",
+  "rb_n": "Les noms et les valeurs des images sont des exemples. Touche une image pour la voir en grand.",
   "n_hilf": "Soutenir",
   "u_t": "JE Racemate te plaît ?",
   "u_p": "Le programme est gratuit, sans compte ni inscription. Si tu veux soutenir ce travail, un petit don me ferait plaisir. Il est volontaire et ne débloque rien.",
@@ -104,7 +117,6 @@ const TEXTE = {
   "bx2": "Change le pneu avant gauche",
   "bx3": "Fuel ratio à 0,85",
   "bx4": "Répare tout",
-  "m1": "Tous les incidents de la course dans une liste. Un clic t’amène au bon moment du replay.",
   "m2t": "Calcul du carburant",
   "m2": "Prépare tes relais et tes arrêts avec ta consommation réelle ou avec tes propres valeurs.",
   "m3t": "Trois langues",

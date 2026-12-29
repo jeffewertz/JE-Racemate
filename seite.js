@@ -17,6 +17,7 @@
     const t = TEXTE[neu] || deutsch;
     for (const e of alle('[data-t]')) e.textContent = t[e.dataset.t];
     for (const e of alle('[data-b]')) e.src = `bilder/${neu}_${e.dataset.b}.webp`;
+    for (const e of alle('[data-h]')) e.href = `bilder/${neu}_${e.dataset.h}.webp`;
     for (const e of alle('.rufe [data-ton]')) e.textContent = RUFE[neu][e.dataset.ton];
     for (const e of alle('[data-s]')) e.textContent = RUFE[neu][e.dataset.s];
     for (const e of alle('[data-q]')) e.textContent = FRAGEN[neu][e.dataset.q];
