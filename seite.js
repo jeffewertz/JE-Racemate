@@ -2,7 +2,7 @@
   const alle = (s) => document.querySelectorAll(s);
   const deutsch = {};
   for (const e of alle('[data-t]')) deutsch[e.dataset.t] = e.textContent;
-  let sprache = 'de', ton = null, knopf = null;
+  let sprache = 'de', ton = null, knopf = null, downloads = 0;
 
   const stopp = () => {
     ton?.pause();
@@ -16,6 +16,10 @@
     document.documentElement.lang = neu;
     const t = TEXTE[neu] || deutsch;
     for (const e of alle('[data-t]')) e.textContent = t[e.dataset.t];
+    for (const e of alle('.zahl')) {
+      e.textContent = e.textContent.replace('{n}', downloads.toLocaleString(neu));
+      e.hidden = downloads < 2;
+    }
     for (const e of alle('[data-b]')) e.src = `bilder/${neu}_${e.dataset.b}.webp`;
     for (const e of alle('[data-h]')) e.href = `bilder/${neu}_${e.dataset.h}.webp`;
     for (const e of alle('.rufe [data-ton]')) e.textContent = RUFE[neu][e.dataset.ton];
@@ -46,4 +50,15 @@
   const bekannt = ['de', 'en', 'fr'];
   if (!bekannt.includes(wahl)) wahl = navigator.languages.map((l) => l.slice(0, 2)).find((l) => bekannt.includes(l)) || 'en';
   setze(wahl);
+
+  // Downloads aller Versionen, so wie GitHub sie zählt. Antwortet GitHub nicht, bleibt die Zeile weg.
+  fetch('https://api.github.com/repos/jeffewertz/JE-Racemate/releases?per_page=100')
+    .then((r) => (r.ok ? r.json() : []))
+    .then((liste) => {
+      downloads = liste.flatMap((v) => v.assets).reduce((n, d) => n + d.download_count, 0);
+      const e = document.querySelector('.zahl');
+      e.textContent = (TEXTE[sprache] || deutsch).zahl.replace('{n}', downloads.toLocaleString(sprache));
+      e.hidden = downloads < 2;
+    })
+    .catch(() => {});
 }
