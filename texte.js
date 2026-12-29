@@ -1,6 +1,8 @@
 // Englisch und Französisch. Der deutsche Text steht direkt in index.html.
 const TEXTE = {
  "en": {
+  "sp_neu2": "Coming soon",
+  "sp_h": "Load your strategy from Stintpilot",
   "sp_t": "Your strategy from Stintpilot",
   "sp_neu": "Coming soon",
   "sp1": "Do you plan your races with Stintpilot? Then you will be able to paste the link to your plan into JE Racemate. The spotter calls every planned stop and tells you whether you are on plan.",
@@ -80,6 +82,8 @@ const TEXTE = {
   "f8": "report on GitHub"
  },
  "fr": {
+  "sp_neu2": "Bientôt disponible",
+  "sp_h": "Charge ta stratégie de Stintpilot",
   "sp_t": "Ta stratégie de Stintpilot",
   "sp_neu": "Bientôt disponible",
   "sp1": "Tu prépares tes courses avec Stintpilot ? Tu pourras alors coller le lien de ton plan dans JE Racemate. Le spotter annonce chaque arrêt prévu et te dit si tu es dans le plan.",
