@@ -52,7 +52,7 @@
   setze(wahl);
 
   // Downloads aller Versionen, so wie GitHub sie zählt. Antwortet GitHub nicht, bleibt die Zeile weg.
-  fetch('https://api.github.com/repos/jeffewertz/JE-Racemate/releases?per_page=100')
+  if (document.querySelector('.zahl')) fetch('https://api.github.com/repos/jeffewertz/JE-Racemate/releases?per_page=100')
     .then((r) => (r.ok ? r.json() : []))
     .then((liste) => {
       downloads = liste.flatMap((v) => v.assets).reduce((n, d) => n + d.download_count, 0);

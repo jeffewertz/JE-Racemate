@@ -6,7 +6,8 @@
 <meta name="description" content="Spotter mit Stimme und HUD für Le Mans Ultimate. Kostenlos für Windows, auf Deutsch, Englisch und Französisch.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="bilder/symbol.png">
-<link rel="stylesheet" href="stil.css?v=6">
+<link rel="stylesheet" href="stil.css?v=7">
+<script>if(location.hash==='#strategie')location.replace('updates.html#strategie')</script>
 </head>
 <body>
 <nav>
@@ -16,7 +17,7 @@
     <a href="#hud">HUD</a>
     <a href="#rennen">Race Control</a>
     <a href="#box" data-t="n_box">Boxenmenü</a>
-    <a href="#strategie">Stintpilot</a>
+    <a href="updates.html" data-t="n_up">Updates</a>
     <a href="#hilf" data-t="n_hilf">Unterstützen</a>
     <a href="#download">Download</a>
   </div>
@@ -36,7 +37,7 @@
     <h1 data-t="titel">Dein Spotter für Le Mans Ultimate</h1>
     <p data-t="unter">Er sagt dir, wer neben dir fährt, rechnet deine Energie aus und antwortet, wenn du ihn etwas fragst. Dazu ein HUD, das du dir selbst zusammenstellst.</p>
     <p class="los"><a class="knopf" href="https://github.com/jeffewertz/JE-Racemate/releases" data-t="laden">Kostenlos herunterladen</a><span data-t="klein">Beta für Windows</span></p>
-    <p><a class="hinweis" href="#strategie"><b data-t="sp_neu2">Kommt bald</b><span data-t="sp_h">Lade deine Strategie aus Stintpilot</span></a></p>
+    <p><a href="updates.html" data-t="up_l">Was neu ist und was kommt</a></p>
   </div>
   <div class="live">
     <img data-b="standings" src="bilder/de_standings.webp" alt="Standings" width="974" height="312">
@@ -102,15 +103,6 @@
     </div>
     <a data-h="leitung" href="bilder/de_leitung.webp"><img class="gross" data-b="leitung" src="bilder/de_leitung.webp" alt="Race Control" width="2140" height="1244" loading="lazy"><img class="schmal" data-b="leitung_klein" src="bilder/de_leitung_klein.webp" alt="Race Control" width="1272" height="1066" loading="lazy"></a>
   </div>
-  <div class="schau">
-    <div>
-      <h2 data-t="rb_t">Rennbericht</h2>
-      <p class="kommt" data-t="rb_neu">Kommt mit Version 0.0.7</p>
-      <p data-t="rb1">Nach dem Ziel siehst du Rundenzeiten, Positionen, Verbrauch und Stopps auf einer Seite.</p>
-      <p data-t="rb2">Mit einem Klick wird daraus ein Bild, zum Beispiel für Discord. Die Daten bleiben auf deinem Computer.</p>
-    </div>
-    <a data-h="bericht" href="bilder/de_bericht.webp"><img data-b="bericht" src="bilder/de_bericht.webp" alt="" width="1600" height="1000" loading="lazy"></a>
-  </div>
   <p class="notiz" data-t="rb_n">Namen und Werte auf den Bildern sind Beispiele. Tipp auf ein Bild, um es groß zu sehen.</p>
 </section>
 
@@ -128,22 +120,6 @@
   <div class="zwei">
     <div><h3 data-t="m2t">Tankrechner</h3><p data-t="m2">Stints und Stopps planen, mit deinem echten Verbrauch oder mit Werten von Hand.</p></div>
     <div><h3 data-t="m3t">Drei Sprachen</h3><p data-t="m3">Programm, HUD und Stimme auf Deutsch, Englisch und Französisch. Einheiten wählst du selbst.</p></div>
-  </div>
-</section>
-
-<section id="strategie" class="tief">
-  <div class="zwei">
-    <div>
-      <h2 data-t="sp_t">Deine Strategie aus Stintpilot</h2>
-      <p class="kommt" data-t="sp_neu">Kommt bald</p>
-      <p data-t="sp1">Du planst deine Rennen mit Stintpilot? Dann kannst du den Link zu deinem Plan bald in JE Racemate einfügen. Der Spotter sagt dir jeden geplanten Stopp an und ob du im Plan liegst.</p>
-      <p data-t="sp2">Auf Wunsch trägt er den nächsten Stopp auch ins Boxenmenü ein: Energie, Fuel Ratio und Reifen.</p>
-      <p><a href="https://stintpilot.vercel.app/" data-t="sp_l">Zu Stintpilot</a></p>
-    </div>
-    <div class="gespraech">
-      <p><b data-t="sp_q1">Wie liege ich auf der Strategie?</b><span data-t="sp_a1">Du bist 2,3 Prozent unter dem Plan. Fahr 4,33 Prozent pro Runde, dann passt es.</span></p>
-      <p><b data-t="sp_q2">Was machen wir beim Stopp?</b><span data-t="sp_a2">Auf 100 Prozent Energie tanken, Fuel Ratio 0,83, vier neue Reifen.</span></p>
-    </div>
   </div>
 </section>
 
@@ -178,7 +154,7 @@
     <p><span data-t="f6">Verantwortlich:</span> <a href="https://github.com/jeffewertz">jeffewertz</a>. <span data-t="f7">Fragen und Fehler:</span> <a href="https://github.com/jeffewertz/JE-Racemate/issues" data-t="f8">auf GitHub melden</a></p>
   </div>
 </footer>
-<script src="texte.js?v=6"></script>
-<script src="seite.js?v=6"></script>
+<script src="texte.js?v=7"></script>
+<script src="seite.js?v=7"></script>
 </body>
 </html>
