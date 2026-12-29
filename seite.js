@@ -55,7 +55,9 @@
   if (document.querySelector('.zahl')) fetch('https://api.github.com/repos/jeffewertz/JE-Racemate/releases?per_page=100')
     .then((r) => (r.ok ? r.json() : []))
     .then((liste) => {
-      downloads = liste.flatMap((v) => v.assets).reduce((n, d) => n + d.download_count, 0);
+      if (!liste.length) return;
+      // 0.0.4 und 0.0.5 gibt es auf GitHub nicht mehr, sie wurden zusammen 4-mal geladen
+      downloads = 4 + liste.filter((v) => !['v0.0.4', 'v0.0.5'].includes(v.tag_name)).flatMap((v) => v.assets).reduce((n, d) => n + d.download_count, 0);
       const e = document.querySelector('.zahl');
       e.textContent = (TEXTE[sprache] || deutsch).zahl.replace('{n}', downloads.toLocaleString(sprache));
       e.hidden = downloads < 2;

@@ -100,11 +100,9 @@ const TEXTE = {
   "v6_4": "Clearer HUD settings, almost every value can be switched on its own",
   "v6_5": "Yellow flags with the sector",
   "v6_6": "Install updates right inside the app",
-  "v5d": "24 December 2026",
-  "v5_1": "Race Control: all incidents in one list, one click jumps to the replay",
-  "v5_2": "Every sentence is finished, outdated calls are dropped",
-  "v4d": "24 December 2026",
-  "v4_1": "A note at start when there is a newer version"
+  "v6_7": "Race Control: all incidents in one list, one click jumps to the replay",
+  "v6_8": "Every sentence is finished, outdated calls are dropped",
+  "v6_9": "A note at start when there is a newer version"
  },
  "fr": {
   "sp_t": "Ta stratégie de Stintpilot",
@@ -206,11 +204,9 @@ const TEXTE = {
   "v6_4": "Réglages du HUD plus clairs, presque chaque valeur s’active séparément",
   "v6_5": "Drapeaux jaunes avec le secteur",
   "v6_6": "Installer les mises à jour dans le programme",
-  "v5d": "24 décembre 2026",
-  "v5_1": "Race Control : tous les incidents dans une liste, un clic ouvre le replay",
-  "v5_2": "Chaque phrase est terminée, les annonces dépassées sont supprimées",
-  "v4d": "24 décembre 2026",
-  "v4_1": "Un message au démarrage quand une version plus récente existe"
+  "v6_7": "Race Control : tous les incidents dans une liste, un clic ouvre le replay",
+  "v6_8": "Chaque phrase est terminée, les annonces dépassées sont supprimées",
+  "v6_9": "Un message au démarrage quand une version plus récente existe"
  }
 };
 // Was die Hörproben sagen (ton/<Sprache>_<Name>.mp3)
