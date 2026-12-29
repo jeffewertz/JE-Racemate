@@ -1,103 +1,20 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<title>JE Racemate: Updates</title>
-<meta name="description" content="Was bei JE Racemate neu ist und was als Nächstes kommt.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="bilder/symbol.png">
-<link rel="stylesheet" href="stil.css?v=9">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JE Racemate ist umgezogen</title>
+<link rel="canonical" href="https://je-racemate.com/">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://je-racemate.com/">
+<script>
+  // Gleiche Unterseite auf der neuen Adresse öffnen (ohne das alte /JE-Racemate davor)
+  var ziel = 'https://je-racemate.com' + location.pathname.replace(/^\/JE-Racemate/, '') + location.search + location.hash;
+  location.replace(ziel);
+</script>
+<style>body{font-family:system-ui,Arial,sans-serif;background:#0b0b0d;color:#eee;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0}a{color:#DA0131}</style>
 </head>
 <body>
-<nav>
-  <a class="logo" href="index.html#start"><img src="bilder/logo.webp" alt="JE Racemate" width="1000" height="257"></a>
-  <div class="wege">
-    <a href="index.html#stimme" data-t="n_stimme">Stimme</a>
-    <a href="index.html#hud">HUD</a>
-    <a href="index.html#rennen">Race Control</a>
-    <a href="index.html#box" data-t="n_box">Boxenmenü</a>
-    <a href="updates.html" data-t="n_up" aria-current="page">Updates</a>
-    <a href="index.html#hilf" data-t="n_hilf">Unterstützen</a>
-    <a href="index.html#download">Download</a>
-  </div>
-  <div class="sprachen" role="group" aria-label="Sprache / Language / Langue">
-    <button id="s-de" lang="de" aria-label="Deutsch">DE</button>
-    <button id="s-en" lang="en" aria-label="English">EN</button>
-    <button id="s-fr" lang="fr" aria-label="Français">FR</button>
-  </div>
-</nav>
-
-<section class="updates">
-  <h1 data-t="n_up">Updates</h1>
-  <p class="vor" data-t="up_p">Hier siehst du, was als Nächstes kommt und was in den letzten Versionen neu war.</p>
-</section>
-
-<section id="kommt" class="tief">
-  <div class="kopf">
-    <h2 data-t="up_k">Kommt mit Version 0.0.7</h2>
-    <p data-t="up_kp">Diese Version ist noch in Arbeit. Einen festen Termin gibt es nicht.</p>
-  </div>
-<div id="strategie">
-  <div class="zwei">
-    <div>
-      <h3 data-t="sp_t">Deine Strategie aus Stintpilot</h3>
-      <p data-t="sp1">Du planst deine Rennen mit Stintpilot? Dann kannst du den Link zu deinem Plan in JE Racemate einfügen. Der Spotter sagt dir jeden geplanten Stopp an und ob du im Plan liegst.</p>
-      <p data-t="sp2">Auf Wunsch trägt er den nächsten Stopp auch ins Boxenmenü ein: Energie, Fuel Ratio und Reifen.</p>
-      <p><a href="https://stintpilot.vercel.app/" data-t="sp_l">Zu Stintpilot</a></p>
-    </div>
-    <div class="gespraech">
-      <p><b data-t="sp_q1">Wie liege ich auf der Strategie?</b><span data-t="sp_a1">Du bist 2,3 Prozent unter dem Plan. Fahr 4,33 Prozent pro Runde, dann passt es.</span></p>
-      <p><b data-t="sp_q2">Was machen wir beim Stopp?</b><span data-t="sp_a2">Auf 100 Prozent Energie tanken, Fuel Ratio 0,83, vier neue Reifen.</span></p>
-    </div>
-  </div>
-</div>
-  <div class="schau" id="bericht">
-    <div>
-      <h3 data-t="rb_t">Rennbericht</h3>
-      <p data-t="rb1">Nach dem Ziel siehst du Rundenzeiten, Positionen, Verbrauch und Stopps auf einer Seite.</p>
-      <p data-t="rb2">Mit einem Klick wird daraus ein Bild, zum Beispiel für Discord. Die Daten bleiben auf deinem Computer.</p>
-    </div>
-    <a data-h="bericht" href="bilder/de_bericht.webp"><img data-b="bericht" src="bilder/de_bericht.webp" alt="" width="1600" height="1000" loading="lazy"></a>
-  </div>
-  <p class="notiz" data-t="rb_n">Namen und Werte auf den Bildern sind Beispiele. Tipp auf ein Bild, um es groß zu sehen.</p>
-  <h3 class="ausser" data-t="up_a">Außerdem neu</h3>
-  <div class="zwei neues">
-    <div><h4 data-t="u7at">Fragen und Ansagen</h4><p data-t="u7a">Der Spotter versteht rund 20 neue Fragen, zum Beispiel nach Reifentemperatur, Verschleiß pro Runde oder den Zeiten des Vordermanns. Blaue Flaggen sagt er zuverlässiger an, dazu Restzeit, Limiter und langsame Autos voraus.</p></div>
-    <div><h4 data-t="u7bt">HUD-Profile</h4><p data-t="u7b">Speichere mehrere Anordnungen, wechsle sie mit einer Taste am Lenkrad oder gib sie als Datei weiter. Tacho und Dashboard sind jetzt zwei eigene Fenster.</p></div>
-    <div><h4 data-t="u7ct">Gegner und Reifen</h4><p data-t="u7c">Der Spotter meldet, wenn dein Gegner an die Box fährt, vergleicht eure Rundenzeiten und sagt dir, wann die Reifen warm sind.</p></div>
-    <div><h4 data-t="u7dt">Sprache und Anleitung</h4><p data-t="u7d">Der Spotter kann eine andere Sprache sprechen als das Programm. Eine Anleitung mit Bildern ist in allen drei Sprachen dabei.</p></div>
-  </div>
-</section>
-
-<section id="bisher">
-  <div class="kopf"><h2 data-t="up_b">Bisherige Versionen</h2></div>
-    <div class="version">
-      <div><h3>Beta 0.0.6</h3><p data-t="v6d">26. Dezember 2026</p><p class="kommt" data-t="up_v">Aktuelle Version</p></div>
-      <ul>
-        <li data-t="v6_1">Aus JE Spotter wird JE Racemate, mit neuem Logo</li>
-        <li data-t="v6_2">Programm, HUD und Spotter auf Deutsch, Englisch und Französisch</li>
-        <li data-t="v6_3">Boxenmenü mit der Stimme einstellen</li>
-        <li data-t="v6_4">Übersichtlichere HUD-Einstellungen, fast jeder Wert einzeln schaltbar</li>
-        <li data-t="v6_5">Gelbe Flaggen mit Sektor</li>
-        <li data-t="v6_6">Updates direkt im Programm installieren</li>
-        <li data-t="v6_7">Race Control: alle Vorfälle in einer Liste, ein Klick springt ins Replay</li>
-        <li data-t="v6_8">Jeder Satz wird zu Ende gesprochen, veraltete Ansagen fallen weg</li>
-        <li data-t="v6_9">Hinweis beim Start, wenn es eine neuere Version gibt</li>
-      </ul>
-    </div>
-  <p class="notiz"><a href="https://github.com/jeffewertz/JE-Racemate/releases" data-t="up_g">Alle Versionen auf GitHub</a></p>
-</section>
-
-<footer>
-  <img src="bilder/logo.webp" alt="JE Racemate" width="1000" height="257">
-  <div>
-    <p data-t="f1">JE Racemate ist ein unabhängiges Programm. Es gehört nicht zu Studio 397, Motorsport Games, der FIA WEC oder den 24 Stunden von Le Mans. Alle Marken gehören ihren Inhabern.</p>
-    <p><span data-t="f3">Stimme: Supertonic 3.</span></p>
-    <p><span data-t="f4">Datenschutz: Diese Seite nutzt keine Cookies und keine Statistik, deine Sprachwahl bleibt in deinem Browser. Sie liegt bei GitHub, das aus Sicherheitsgründen die IP-Adresse der Besucher speichert. Nur für die Zahl der Downloads fragt dein Browser GitHub ab.</span> <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" data-t="f5">Datenschutz bei GitHub</a></p>
-    <p><span data-t="f6">Verantwortlich:</span> <a href="https://github.com/jeffewertz">jeffewertz</a>. <span data-t="f7">Fragen und Fehler:</span> <a href="https://github.com/jeffewertz/JE-Racemate/issues" data-t="f8">auf GitHub melden</a></p>
-  </div>
-</footer>
-<script src="texte.js?v=9"></script>
-<script src="seite.js?v=9"></script>
+<p>JE Racemate ist umgezogen. Weiter zu <a href="https://je-racemate.com/">je-racemate.com</a>.</p>
 </body>
 </html>
