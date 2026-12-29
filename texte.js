@@ -1,6 +1,15 @@
 // Englisch und Französisch. Der deutsche Text steht direkt in index.html.
 const TEXTE = {
  "en": {
+  "sp_t": "Your strategy from Stintpilot",
+  "sp_neu": "Coming soon",
+  "sp1": "Do you plan your races with Stintpilot? Then you will be able to paste the link to your plan into JE Racemate. The spotter calls every planned stop and tells you whether you are on plan.",
+  "sp2": "If you like, it also enters the next stop in the pit menu: energy, fuel ratio and tyres.",
+  "sp_l": "Go to Stintpilot",
+  "sp_q1": "How am I doing on the strategy?",
+  "sp_a1": "You're 2.3 percent below the plan. Use 4.33 percent per lap and it fits.",
+  "sp_q2": "What are we doing at the stop?",
+  "sp_a2": "Refuel to 100 percent energy, fuel ratio 0.83, four new tyres.",
   "rc1": "Accidents, track limits, penalties, flags and pit stops are listed during the race, for every car or just for you.",
   "rc2": "Click an incident and the LMU replay jumps to just before it. This works as soon as you are out of the car.",
   "rb_t": "Race report",
@@ -71,6 +80,15 @@ const TEXTE = {
   "f8": "report on GitHub"
  },
  "fr": {
+  "sp_t": "Ta stratégie de Stintpilot",
+  "sp_neu": "Bientôt disponible",
+  "sp1": "Tu prépares tes courses avec Stintpilot ? Tu pourras alors coller le lien de ton plan dans JE Racemate. Le spotter annonce chaque arrêt prévu et te dit si tu es dans le plan.",
+  "sp2": "Si tu veux, il entre aussi le prochain arrêt dans le menu des stands : énergie, ratio de carburant et pneus.",
+  "sp_l": "Aller sur Stintpilot",
+  "sp_q1": "Où j’en suis dans la stratégie ?",
+  "sp_a1": "Tu es 2,3 pour cent en dessous du plan. Consomme 4,33 pour cent par tour et ça passe.",
+  "sp_q2": "Qu’est-ce qu’on fait à l’arrêt ?",
+  "sp_a2": "Ravitailler à 100 pour cent d’énergie, ratio de carburant 0,83, quatre pneus neufs.",
   "rc1": "Accidents, limites de piste, pénalités, drapeaux et arrêts aux stands s’affichent dans une liste pendant la course, pour toutes les voitures ou seulement pour toi.",
   "rc2": "Clique sur un incident et le replay de LMU saute juste avant. Ça marche dès que tu n’es plus dans la voiture.",
   "rb_t": "Bilan de course",

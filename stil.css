@@ -81,6 +81,12 @@ figcaption b{display:block;color:#fff;font-size:19px}
 .schau .schmal{display:none}
 .kommt{display:inline-block;background:var(--rot);font-weight:600;padding:5px 12px;border-radius:6px}
 
+.gespraech{align-self:center}
+.gespraech p{background:#8f0020;border-radius:12px;padding:16px 20px;margin-top:0}
+.gespraech p+p{margin-top:14px}
+.gespraech b,.gespraech span{display:block}
+.gespraech span{margin-top:4px}
+
 .blasen{display:flex;flex-wrap:wrap;gap:20px 26px;margin-bottom:clamp(48px,6vw,80px)}
 .blasen p{position:relative;transform:skewX(-10deg);background:var(--rot);border-radius:14px;padding:16px 26px;font:italic 800 clamp(24px,2.7vw,34px)/1.1 "Barlow Condensed",sans-serif;margin-bottom:18px}
 .blasen p::after{content:"";position:absolute;left:28px;top:calc(100% - 1px);border:solid transparent;border-width:20px 26px 0 6px;border-top-color:var(--rot)}
